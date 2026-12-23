@@ -111,6 +111,7 @@
         ],
         "name": "YouTube Subscriber Tracker",
         "img": "assets/img/portfolio/thumbnails/3.jpg",
+        "page": "projects/3/index.html",
         "description": "I upcycle an old Samsung Galaxy tablet, Walnut and Cherry into a beautiful display for my office wall.",
         "sections": [
             {
@@ -136,6 +137,7 @@
         ],
         "name": "Mother's Day Gift",
         "img": "assets/img/portfolio/thumbnails/48.jpg",
+        "page": "projects/48/index.html",
         "description": "Made a Mother's Day gift for my wife using the Glowforge",
         "sections": [
             {
@@ -156,6 +158,7 @@
         ],
         "name": "Glowforge Stand",
         "img": "assets/img/portfolio/thumbnails/51.jpg",
+        "page": "projects/51/index.html",
         "description": "Custom built stand for my Glowforge",
         "sections": [
             {
@@ -200,6 +203,7 @@
         ],
         "name": "Confirmation Gifts",
         "img": "assets/img/portfolio/thumbnails/60.jpg",
+        "page": "projects/60/index.html",
         "description": "Create Confirmation gifts for confirmans using the Glowforge",
         "sections": [
             {
@@ -231,6 +235,7 @@
         ],
         "name": "Air Quality Monitor",
         "img": "assets/img/portfolio/thumbnails/52.jpg",
+        "page": "projects/52/index.html",
         "description": "",
         "sections": [
             {
@@ -369,6 +374,7 @@
         ],
         "name": "2020 Marching Band Props",
         "img": "assets/img/portfolio/thumbnails/53.jpg",
+        "page": "projects/53/index.html",
         "sections": [
             {
                 "video": "https://www.youtube.com/embed/lHc5WUV0FhU"
@@ -417,6 +423,7 @@
         ],
         "name": "2018 Marching Band Props",
         "img": "assets/img/portfolio/thumbnails/11.jpg",
+        "page": "projects/11/index.html",
         "sections": [
             {
                 "video": "https://www.youtube.com/embed/iUEXcBYZqIc"
@@ -465,6 +472,7 @@
         ],
         "name": "Custom Percussion Slap Stick",
         "img": "assets/img/portfolio/thumbnails/50.jpg",
+        "page": "projects/50/index.html",
         "description": "Custom built slap sticks for the high school band to replace ones they broke.",
         "sections": [
             {
@@ -503,6 +511,7 @@
         ],
         "name": "Miter Sled Jig",
         "img": "assets/img/portfolio/thumbnails/42.jpg",
+        "page": "projects/42/index.html",
         "description": "I built a miter sled jig for my table saw to make my project builds faster.",
         "sections": [
             {
@@ -550,6 +559,7 @@
         ],
         "name": "Commodore VIC 20 to VGA Monitor",
         "img": "assets/img/portfolio/thumbnails/21.jpg",
+        "page": "projects/21/index.html",
         "description": "How to hook your Commodore VIC 20 (or Commodore 64) to a VGA Monitor.",
         "sections": [
             {
@@ -563,6 +573,7 @@
         ],
         "name": "Ardunio Controlled Light Switches",
         "img": "assets/img/portfolio/thumbnails/17.jpg",
+        "page": "projects/17/index.html",
         "description": "Ardunio Controlled Light Switches",
         "sections": [
             {
@@ -605,6 +616,7 @@
         ],
         "name": "Camp Kitchen Chuck Boxes",
         "img": "assets/img/portfolio/thumbnails/4.jpg",
+        "page": "projects/4/index.html",
         "description": "My check boxes I built for camping",
         "sections": [
             {
@@ -618,6 +630,7 @@
         ],
         "name": "Patio Chair Prototype",
         "img": "assets/img/portfolio/thumbnails/44.jpg",
+        "page": "projects/44/index.html",
         "description": "In preparation for building some patio chairs for the first time, I first build a prototype of the chair out of 2x6 SPF lumber.",
         "sections": [
             {
@@ -631,6 +644,7 @@
         ],
         "name": "Galaga Control Panel",
         "img": "assets/img/portfolio/thumbnails/41.jpg",
+        "page": "projects/41/index.html",
         "description": "I purchased this Galaga control panel along with an original game PCB off ebay with the idea I will make it into a working console again someday.",
         "sections": [
             {
@@ -645,6 +659,7 @@
         ],
         "name": "CNC Table and Storage",
         "img": "assets/img/portfolio/thumbnails/9.jpg",
+        "page": "projects/9/index.html",
         "description": "It was time for my Stepcraft 840 CNC to have a permanent home in the garage.",
         "sections": [
             {
@@ -685,6 +700,7 @@
         ],
         "name": "Ender 3 Pro Printer",
         "img": "assets/img/portfolio/thumbnails/45.jpg",
+        "page": "projects/45/index.html",
         "description": "I show you how to turn an image into a 3d print using Inkscape, Fusion 360 and Ultimaker Cura to create G-code file that your 3D printer can use to create the object.",
         "sections": [
             {
@@ -701,6 +717,7 @@
         ],
         "name": "Blurts BlackBerry App",
         "img": "assets/img/portfolio/thumbnails/37.jpg",
+        "page": "projects/37/index.html",
         "description": "BlackBerry application written in 2010 and published to BlackBerry App World as one of my MLH Software BlackBerry applications",
         "sections": [
             {
@@ -721,6 +738,7 @@
         ],
         "name": "Water Balloon Cannon",
         "img": "assets/img/portfolio/thumbnails/6.jpg",
+        "page": "projects/6/index.html",
         "description": "The kids and I built a water ballon cannon",
         "sections": [
             {
@@ -740,6 +758,7 @@
         ],
         "name": "JavaScript Date Object and Time Zones",
         "img": "assets/img/portfolio/thumbnails/34.jpg",
+        "page": "projects/34/index.html",
         "description": "How to handle UTC and local time zone when turning a date string into a JavaScript Date object.",
         "sections": [
             {
@@ -754,6 +773,7 @@
         ],
         "name": "Yard Sign / Letters",
         "img": "assets/img/portfolio/thumbnails/8.jpg",
+        "page": "projects/8/index.html",
         "description": "The PTA at my kiddo's school was looking for a cost-effective way to advertise events. Spelling out things with large yard letters seemed to fit the bill and gave me a great excuse to buy a drag knife for my CNC. Check out the video to see how the project worked out.",
         "sections": [
             {
@@ -767,6 +787,7 @@
         ],
         "name": "Bingo Caller BlackBerry App",
         "img": "assets/img/portfolio/thumbnails/35.jpg",
+        "page": "projects/35/index.html",
         "description": "BlackBerry application written in 2012 and published to BlackBerry App World as one of my MLH Software BlackBerry applications",
         "sections": [
             {
@@ -783,6 +804,7 @@
         ],
         "name": "Missed Call Alert BlackBerry App",
         "img": "assets/img/portfolio/thumbnails/38.jpg",
+        "page": "projects/38/index.html",
         "description": "BlackBerry application written in 2009 and published to BlackBerry App World as one of my MLH Software BlackBerry applications",
         "sections": [
             {
@@ -799,6 +821,7 @@
         ],
         "name": "Dust Collection System",
         "img": "assets/img/portfolio/thumbnails/10.jpg",
+        "page": "projects/10/index.html",
         "description": "After sitting idle in the corner of my garage for 10 years, it is finally time to put my dust collector to work. In this video I show how I mounted it to the wall to free up floor space as well as make it a two stage system.",
         "sections": [
             {
@@ -818,6 +841,7 @@
         ],
         "name": "Garage Storage for Camp Chairs",
         "img": "assets/img/portfolio/thumbnails/12.jpg",
+        "page": "projects/12/index.html",
         "description": "Reducing clutter in the garage with a french cleat storage bin to get the camp chairs off the floor.",
         "sections": [
             {
@@ -831,6 +855,7 @@
         ],
         "name": "Code Life YouTube Channel",
         "img": "assets/img/portfolio/thumbnails/13.jpg",
+        "page": "projects/13/index.html",
         "description": "Sharing some of my programming knowledge through videos on my Code Life YouTube channel",
         "sections": [
             {
@@ -850,6 +875,7 @@
         ],
         "name": "Simply Solitaire BlackBerry App",
         "img": "assets/img/portfolio/thumbnails/39.jpg",
+        "page": "projects/39/index.html",
         "description": "BlackBerry application written in 2010 and published to BlackBerry App World as one of my MLH Software BlackBerry applications",
         "sections": [
             {
@@ -866,6 +892,7 @@
         ],
         "name": "Family Pacman Costume",
         "img": "assets/img/portfolio/thumbnails/18.jpg",
+        "page": "projects/18/index.html",
         "sections": [
             {
                 "image": "assets/img/portfolio/thumbnails/18.jpg"
@@ -878,6 +905,7 @@
         ],
         "name": "Command Line BlackBerry App",
         "img": "assets/img/portfolio/thumbnails/36.jpg",
+        "page": "projects/36/index.html",
         "description": "BlackBerry application written in 2012 and published to BlackBerry App World as one of my MLH Software BlackBerry applications",
         "sections": [
             {
@@ -895,6 +923,7 @@
         ],
         "name": "CNC Holddowns",
         "img": "assets/img/portfolio/thumbnails/20.jpg",
+        "page": "projects/20/index.html",
         "sections": [
             {
                 "image": "assets/img/portfolio/thumbnails/20.jpg"
@@ -907,6 +936,7 @@
         ],
         "name": "MLH Software Blackberry Apps",
         "img": "assets/img/portfolio/thumbnails/22.jpg",
+        "page": "projects/22/index.html",
         "description": "When BlackBerry announced they were launching a app store in 2009, I jumped in and started developing BlackBerry apps. I created MLH Software for this work.",
         "sections": [
             {
@@ -925,6 +955,7 @@
         ],
         "name": "DIY Voice Controlled Light Switch",
         "img": "assets/img/portfolio/thumbnails/23.jpg",
+        "page": "projects/23/index.html",
         "description": "In this video I walk you through all the components to get Amazon Echo and Google Home to control a DIY light switch I made.",
         "sections": [
             {
@@ -938,6 +969,7 @@
         ],
         "name": "Wii and Lego Pinewood Derby Car",
         "img": "assets/img/portfolio/thumbnails/26.jpg",
+        "page": "projects/26/index.html",
         "description": "Two of my sons built pinewood drby cars in the style of a Lego block and Wii remote.",
         "sections": [
             {
@@ -951,6 +983,7 @@
         ],
         "name": "Lego Mindstorm Golf Ball Counter",
         "img": "assets/img/portfolio/thumbnails/25.jpg",
+        "page": "projects/25/index.html",
         "description": "My oldest son built and programmed a golf ball counter using lego mindstorm.",
         "sections": [
             {
@@ -964,6 +997,7 @@
         ],
         "name": "Kanban Board for Kids Bed Time",
         "img": "assets/img/portfolio/thumbnails/27.jpg",
+        "page": "projects/27/index.html",
         "description": "Kanban baord to help our kids remember their night time chores and activities.",
         "sections": [
             {
@@ -989,6 +1023,7 @@
         ],
         "name": "Custom Closet Built Ins",
         "img": "assets/img/portfolio/thumbnails/28.jpg",
+        "page": "projects/28/index.html",
         "description": "Custom built closet shelves and drawers",
         "sections": [
             {
@@ -1020,6 +1055,7 @@
         ],
         "name": "Custom Desk / Shelves Built Ins",
         "img": "assets/img/portfolio/thumbnails/29.jpg",
+        "page": "projects/29/index.html",
         "description": "Custom desk and shelves in master bedroom",
         "sections": [
             {
@@ -1037,6 +1073,7 @@
         ],
         "name": "Electronics Desk",
         "img": "assets/img/portfolio/thumbnails/30.jpg",
+        "page": "projects/30/index.html",
         "description": "Electronics workstation setup. The Windows 98 screen should give you some clue to the age of this project.",
         "sections": [
             {
@@ -1053,6 +1090,7 @@
         ],
         "name": "Workbench",
         "img": "assets/img/portfolio/thumbnails/31.jpg",
+        "page": "projects/31/index.html",
         "description": "",
         "sections": [
             {
@@ -1066,6 +1104,7 @@
         ],
         "name": "Mobile Bike Rack",
         "img": "assets/img/portfolio/thumbnails/32.jpg",
+        "page": "projects/32/index.html",
         "description": "",
         "sections": [
             {
